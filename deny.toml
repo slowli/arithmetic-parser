@@ -26,6 +26,7 @@ multiple-versions = "deny"
 wildcards = "deny"
 allow-wildcard-paths = true
 skip-tree = [
+  { name = "windows-sys", version = "^0.61" },
   # `cortex-m` crates (which are only used in the no-std test crate) have some outdated deps.
   { name = "cortex-m", version = "^0.7" },
   { name = "cortex-m-rt", version = "^0.7" },
